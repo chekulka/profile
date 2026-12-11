@@ -23,7 +23,7 @@
 
 ---
 
-**Q3 (calculation).** The CS event study reads +4.47 at e = 4 (waves 1 and 2) and +6.16 at e = 5 (wave 1 only). Wave effects are +5.27 (wave 1), +2.27 (wave 2) and +2.05 (wave 3). Roughly what share of the overall wave-1 vs. typical-wave gap does wave 1 represent, i.e., how many times bigger is wave 1's effect than the average of waves 2–3?
+**Q3 (calculation).** The CS event study reads +4.47 at e = 4 (waves 1 and 2) and +6.16 at e = 5 (wave 1 only). Wave effects are +5.27 (wave 1), +2.27 (wave 2) and +2.05 (wave 3). How many times bigger is wave 1's effect than the average of waves 2–3?
 
 <details><summary>Answer</summary>
 
