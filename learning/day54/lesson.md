@@ -40,7 +40,7 @@ It takes user-level **paths** (display → social → email → search → sign-
 | **MMM** | All channels including offline, budget allocation, saturation | Observational, needs calibration |
 | **MTA** | Fast, granular **within-channel optimization** (creative, keyword, audience) when used carefully | Not causal across channels; privacy-limited |
 
-**The practical rule:** experiments **calibrate** MMM (Day 53). MMM sets **cross-channel budgets**. MTA is used only for **within-channel, relative** decisions, ideally corrected with incrementality factors from experiments ("search is about 9% incremental, not 65%").
+**The practical rule:** experiments **calibrate** MMM (Day 53). MMM sets **cross-channel budgets**. MTA is used only for **within-channel, relative** decisions, ideally corrected with incrementality factors from experiments (here: search's true incremental share is about 6%, not the 65% last-touch shows).
 
 ## 2. Study materials (in this order)
 1. 📄 ⭐ **Gordon, Zettelmeyer, Bhargava & Chapsky (2019), "A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook"** (Marketing Science). Read the intro and conclusions (observational methods vs. RCTs): https://www.kellogg.northwestern.edu/faculty/gordon_b/files/fb_comparison.pdf (non-technical whitepaper: https://www.kellogg.northwestern.edu/faculty/gordon_b/files/kellogg_fb_whitepaper.pdf)
